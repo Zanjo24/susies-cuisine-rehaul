@@ -15,8 +15,7 @@ export const menuItems = [
     badge: "Best Seller",
     description:
       "Rich, creamy carabao-milk pudding topped with golden latik curds—a signature Kapampangan delicacy.",
-    image:
-      "https://images.unsplash.com/photo-1551024601-bec78aea704b?auto=format&fit=crop&w=800&q=80"
+    image: "/images/menu/tibok-tibok.jpg"
   },
   {
     id: "sapin-sapin",
@@ -27,32 +26,40 @@ export const menuItems = [
     badge: "Classic",
     description:
       "Layered glutinous rice cake infused with ube, langka, and coconut cream, finished with toasted coconut.",
-    image:
-      "https://images.unsplash.com/photo-1563805042-7684c019e1cb?auto=format&fit=crop&w=800&q=80"
+    image: "/images/menu/Sapin-Sapin-by-Susies-e1637601097555.jpg"
   },
   {
-    id: "biko-latik",
-    name: "Biko with Latik",
+    id: "maja-blanca",
+    name: "Creamy Maja Blanca",
     category: "Kakanin & Sweets",
-    price: 135,
+    price: 140,
     featured: false,
     badge: "",
     description:
-      "Sweet sticky rice slow-cooked in brown sugar and coconut milk with rich latik on top.",
-    image:
-      "https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=800&q=80"
+      "Velvety coconut milk pudding studded with sweet corn kernels and topped with toasted latik.",
+    image: "/images/menu/creamy-maja-blanca-1.jpg"
   },
   {
     id: "pichi-pichi",
-    name: "Pichi-Pichi",
+    name: "Pichi-Pichi with Cheese",
     category: "Kakanin & Sweets",
     price: 120,
     featured: false,
     badge: "",
     description:
-      "Chewy steamed cassava treat coated in grated coconut or topped with savory cheddar cheese.",
-    image:
-      "https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=800&q=80"
+      "Chewy steamed cassava treat generously topped with grated cheddar cheese or fresh coconut.",
+    image: "/images/menu/Pichi-Pichi-with-Cheese-by-Amber.jpg"
+  },
+  {
+    id: "halo-halo",
+    name: "Special Halo-Halo",
+    category: "Kakanin & Sweets",
+    price: 135,
+    featured: false,
+    badge: "Cooler",
+    description:
+      "Refreshing Kapampangan shaved-ice dessert layered with sweet beans, macapuno, leche flan, and ube.",
+    image: "/images/menu/halo halo.png"
   },
   {
     id: "pancit-luglug",
@@ -63,8 +70,7 @@ export const menuItems = [
     badge: "Merienda Favorite",
     description:
       "Thick rice noodles drenched in savory annatto-tinted sauce with shrimp, egg slices, chicharon, and calamansi.",
-    image:
-      "https://images.unsplash.com/photo-1569718212165-3a8278d5f624?auto=format&fit=crop&w=800&q=80"
+    image: "/images/menu/Pampanga-Cuisine-Palabok--e1656933511157.jpg"
   },
   {
     id: "palabok-bilao",
@@ -75,8 +81,7 @@ export const menuItems = [
     badge: "",
     description:
       "Springy noodles topped with rich garlic-shrimp gravy, smoked fish flakes, tofu, and crispy toppings.",
-    image:
-      "https://images.unsplash.com/photo-1555126634-323283e090fa?auto=format&fit=crop&w=800&q=80"
+    image: "/images/menu/Pampanga-Cuisine-Palabok--e1656933511157.jpg"
   },
   {
     id: "fiesta-kakanin-box",
@@ -87,8 +92,7 @@ export const menuItems = [
     badge: "Great for pasalubong",
     description:
       "Curated box of assorted kakanin favorites ideal for birthdays, office gatherings, and pasalubong.",
-    image:
-      "https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=800&q=80"
+    image: "/images/menu/Sapin-Sapin-by-Susies-e1637601097555.jpg"
   },
   {
     id: "merienda-bilao",
@@ -99,7 +103,6 @@ export const menuItems = [
     badge: "Group Set",
     description:
       "Generous celebration platter combining savory noodles and sweet kakanin slices for sharing.",
-    image:
-      "https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=800&q=80"
+    image: "/images/menu/Pampanga-Cuisine-Palabok--e1656933511157.jpg"
   }
 ];
