@@ -1,0 +1,27 @@
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+#root {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.card-img-cover {
+  height: 220px;
+  object-fit: cover;
+  width: 100%;
+}
+
+.team-avatar-cover {
+  height: 260px;
+  object-fit: cover;
+  width: 100%;
+}
